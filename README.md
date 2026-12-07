@@ -1,105 +1,68 @@
-<h1 align="center">👋 Hi, I'm Hugo Henrique</h1>
-<h3 align="center">Front-End Developer • Angular • React.js • TypeScript • Tailwind CSS</h3>
+<h1 align="center">Hi, I'm Hugo Henrique</h1>
+<h3 align="center">Frontend Developer | Angular 19/20+ • Signals • Zoneless • RxJS • Nx Workspace • Design Systems</h3>
 
 ---
 
-## 🔥 About Me
+## About Me
 
-Front-End Developer with **over 3 years of experience** turning ideas into clean, efficient, and user-friendly interfaces. I specialize in **Angular + React.js + TypeScript + Tailwind CSS**, with strong attention to usability, accessibility, and performance.
+Frontend Developer with **4+ years of hands-on Angular engineering experience** (and **12+ years in enterprise software, agile delivery, and technical support** at Theòs Sistemas Eclesiais). I build fast, modular, and maintainable web applications using **Angular 19/20+, TypeScript, Standalone Components, Angular Signals, Nx Workspace, and Tailwind CSS**.
 
-I have extensive experience in:
+What I focus on day to day:
 
-- Creating and maintaining **internal Design Systems**, ensuring visual consistency and accelerating delivery.  
-- Migrating legacy systems → modernizing the frontend stack, applying best practices, reducing technical debt, and improving maintainability.  
-- Integrating with REST APIs and using Firebase (Auth, Firestore, Hosting) across multiple projects.  
-- Coding best practices: clean code, code reviews, basic testing, version control, and documentation.  
-- Collaborating with multidisciplinary teams, product, UX/UI, and stakeholders, guided by agile methodologies (Scrum) and results-oriented practices.
-
-I am driven by challenges that allow me to learn something new and make a real impact — responsive interfaces that work well for every user, smooth experiences that make apps easy to use, and front-end solutions that are easy to maintain now and in the future.
+- **Performance & Reactivity:** Zoneless Change Detection, `OnPush`, Angular Signals (`signal`, `computed`), `DestroyRef` / `takeUntilDestroyed`, and clean RxJS streams.
+- **Scalable Architecture:** Modular monorepos with **Nx Workspace**, Standalone Components, and modern control flow (`@if`, `@for`, `@switch`).
+- **Design Systems & Real-Time UI:** Reusable component libraries built with Tailwind CSS + CSS Variables and real-time dashboards over SignalR.
+- **Quality & Testing:** Unit testing with **Jest** and **Jasmine/Karma**, Clean Code, and consistent code reviews.
 
 ---
 
-## 📫 Contact
+## Contact
 
-- 📧 Email: mr.hugohenrique@gmail.com  
-- 💼 LinkedIn: [linkedin.com/in/mrhugohenrique](https://www.linkedin.com/in/mrhugohenrique)  
----
-
-## 💼 Professional Experience
-
-**Front-End Developer** | Theòs Sistemas Eclesiais *(Sep 2022 – Present)*  
-- Developed robust interfaces using Angular, TypeScript, and Tailwind CSS.  
-- Implemented and standardized an internal Design System, increasing visual consistency across products.  
-- Migrated parts of legacy systems to new versions and cleaner architectures.  
-- Collaborated closely with backend, product, and UX teams to deliver continuous value.
-
-**Scrum Master / Business Analyst** | Theòs Sistemas Eclesiais *(Jul 2020 – Oct 2022)*  
-- Facilitated Scrum ceremonies: planning, reviews, retrospectives.  
-- Managed communication between technical, commercial, and product areas.  
-- Supported alignment between business expectations and technical deliverables.
----
-
-## 📂 Public Projects
-
-Here are some public projects on my GitHub that showcase my practical skills:
-
-- **[tibar-exchange](https://github.com/mrhugohenrique/tibar-exchange)**  
-  Currency conversion app built with Angular + TypeScript. Highlights logic, numeric form usability, and clean interface.
-
-- **[manga-reader](https://github.com/mrhugohenrique/manga-reader)**  
-  Manga reader / favorites series management project. Angular + Tailwind CSS, focused on responsiveness and reading experience.
-
-- **[webapi-livros-autores](https://github.com/mrhugohenrique/webapi-livros-autores)**  
-  REST API in ASP.NET Core / C#. Uses best practices like DTOs and dependency injection to keep code organized and scalable.
-
-- **[gerador-arquivo](https://github.com/mrhugohenrique/gerador-arquivo)**  
-  Tool for generating and downloading files in multiple formats — demonstrates front-end handling, file logic, upload/download, and usability.
-
-- **[skillforge](https://github.com/mrhugohenrique/skillforge)**  
-  Skill management app, featuring filters, progress tracking, and intuitive interface.
+- **Email:** mr.hugohenrique@gmail.com
+- **LinkedIn:** [linkedin.com/in/mrhugohenrique](https://www.linkedin.com/in/mrhugohenrique/)
+- **Portfolio:** [hugohenrique.vercel.app](https://hugohenrique.vercel.app)
 
 ---
 
-## 🛠️ Tech Stack
+## Professional Experience
 
-| Category | Tools / Technologies |
-|-----------|-----------------------------|
-| **Front-End** | Angular, React.js, TypeScript, JavaScript (ES6+), HTML5, CSS3/SCSS, Tailwind CSS |
-| **Integrations & Back-End** | REST APIs, Firebase (Auth, Firestore, Hosting), ASP.NET Core |
-| **Tools & Processes** | Git, Figma, Unit Testing, Clean Code, Design System, Code Review |
-| **Agile Methodologies** | Scrum, iterative planning, clear communication, incremental delivery |
+**Frontend Developer** | Theòs Sistemas Eclesiais *(Sep 2022 – Present)*
+- Architected and maintained critical modules with Angular 19+, Standalone Components, and Nx Workspace (~15% build-time reduction on critical modules).
+- Improved UI responsiveness in data-heavy screens using Zoneless Change Detection, `OnPush`, and Angular Signals.
+- Refactored legacy templates to modern control flow (`@if`, `@for`, `@switch`), cutting template verbosity by ~20%.
+- Built the internal Design System with Tailwind CSS + CSS Variables, integrated real-time dashboards with SignalR, and maintained unit tests with Jest.
 
----
+**Agile / Scrum Delivery** | Theòs Sistemas Eclesiais *(Jul 2020 – Oct 2022)*
+- Worked in multidisciplinary Scrum squads connecting engineering, product, and business stakeholders to keep deliveries predictable.
 
-## 🎓 Education & Certifications
-
-- Executive MBA in IT Project Management – Centro de Inovação VincIT *(2020-2021)*  
-- Technologist in Systems Analysis and Development – Faculdade Cidade Verde *(2017-2019)*  
-
-**Certifications:**
-
-- Angular 9 Essentials – Loiane Groner  
-- Front-End Angular Expert – Digital Innovation One  
-- Scrum Foundations Professional Certificate – Scrum Alliance  
-- NLW Unite: React Native – Rocketseat  
-- NLW Expert: React Native – Rocketseat  
+**Technical Support & Systems** | Theòs Sistemas Eclesiais *(Jan 2014 – Jun 2020)*
+- Diagnosed enterprise system incidents, maintained SLAs, wrote technical documentation, and partnered with engineering on improvements.
 
 ---
 
-## 🌐 Languages
+## Public Projects
 
-- Portuguese: Native  
-- English: Intermediate
+- **[tibar-exchange](https://github.com/mrhugohenrique/tibar-exchange)** — Currency conversion web app in **Angular 20 + Angular CDK + Tailwind CSS**, with unit tests (Karma/Jasmine).
+- **[manga-reader](https://github.com/mrhugohenrique/manga-reader)** — Manga discovery and reader built with **Angular 20 + Tailwind CSS + RxJS**, integrated with the MangaDex API.
+- **[skillforge](https://github.com/mrhugohenrique/skillforge)** — Skill management dashboard built with **Angular 19 + TypeScript + Jest** unit testing.
+- **[barberPro](https://github.com/mrhugohenrique/barberPro)** — Barbershop scheduling & management web app built with **Angular + SSR + Tailwind CSS + unit tests** ([live](https://barber-pro-seven.vercel.app)).
+- **[webapi-livros-autores](https://github.com/mrhugohenrique/webapi-livros-autores)** — RESTful API in **ASP.NET Core (.NET 8) + EF Core + SQL Server** with DTOs and Swagger.
+- **[gerador-arquivo](https://github.com/mrhugohenrique/gerador-arquivo)** — QA web utility to generate files in custom MB sizes ([live](https://gerador-arquivo.vercel.app)).
+
+---
+
+## Tech Stack
+
+| Category | Tools & Technologies |
+|---|---|
+| **Frontend** | Angular 19/20+, TypeScript, Standalone Components, Angular Signals, Zoneless, RxJS, Tailwind CSS, SCSS |
+| **Architecture & Tooling** | Nx Workspace, Design Systems, Angular CDK, SignalR, Git, Figma |
+| **Testing & Quality** | Jest, Jasmine, Karma, ESLint, Prettier, Clean Code |
+| **Backend & Data** | ASP.NET Core (.NET 8), C#, Entity Framework Core, SQL Server, REST APIs, Firebase |
 
 ---
 
-## 📈 GitHub Stats
+## Education
 
-<div align="center">  
-  <a href="https://github.com/mrhugohenrique">  
-    <img height="160em" src="https://github-readme-stats.vercel.app/api?username=mrhugohenrique&show_icons=true&theme=dark&include_all_commits=true&count_private=true" />  
-    <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrhugohenrique&layout=compact&langs_count=7&theme=dark" />  
-  </a>  
-</div>
-
----
+- **Executive MBA in IT Project Management** — Faculdade Facint / Centro de Inovação VincIT *(2020 – 2021)*
+- **Technologist in Systems Analysis and Development** — UNICIVE *(2017 – 2019)*
